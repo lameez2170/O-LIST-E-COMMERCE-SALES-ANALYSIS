@@ -35,7 +35,7 @@ An end-to-end Excel data analysis project using the Brazilian Olist E-Commerce d
 
 ## Download Excel Workbook
 
-[Click here to view or download the complete Excel project](https://docs.google.com/spreadsheets/d/1AemXzaGzkkHlCN9BoI_9b258VhUDRGvO/edit?usp=drive_link&ouid=100500880990893511478&rtpof=true&sd=true)
+[Download the Complete Olist E-Commerce Sales Analysis Workbook](https://drive.google.com/uc?export=download&id=1AemXzaGzkkHlCN9BoI_9b258VhUDRGvO)
 
 ## Dataset
 Olist Brazilian E-Commerce Public Dataset – Kaggle:
